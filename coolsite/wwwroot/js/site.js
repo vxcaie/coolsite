@@ -1,6 +1,4 @@
-﻿
-
-const choicer = document.getElementById("choicer");
+﻿const choicer = document.getElementById("choicer");
 choicer.addEventListener("change", (event) => {
     const val = event.target.value;
 
