@@ -1,3 +1,10 @@
-h1 {
+.choice {
     border: dashed;
+    color: red; 
+    border-color: cadetblue;
+}
+
+.h2 {
+    color: darkgrey;
+    font-family: 'Californian FB';
 }
