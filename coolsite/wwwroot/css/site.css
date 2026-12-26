@@ -1,10 +1,15 @@
 .choice {
-    border: dashed;
+    border:double;
     color: red; 
-    border-color: cadetblue;
 }
 
-.h2 {
-    color: darkgrey;
-    font-family: 'Californian FB';
+.hl {
+    font-family: 'Calisto MT';
+    font-style:oblique;
+    outline-color:brown;
+}
+
+.lil {
+    font-size: 12px;
+    font-weight: bold;
 }
