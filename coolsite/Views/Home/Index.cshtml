@@ -1,20 +1,22 @@
 ﻿@{
     ViewData["Title"] = "Home Page";
 }
+
 <head>
-    <link rel="stylesheet" src="css\site.css" />
-    <script defer src="js\site.js"></script>
+    <link rel="stylesheet" href="~/css/site.css" />
+    <script defer src="~/js/site.js"></script>
 </head>
+
 <body>
     <div class="text-center">
-        <h2>What do you care most in a <h1 class="hl" id="imp">flagship</h1></h2> <h2> phone?</h2>
-        <p class="lil">* flagship; top of the line</p>
-            <select id="choicer" class="choice">
-                <option>Choose</option>
-                <option class="choice">Camera</option>
-                <option class="choice">SoC</option>
-                <option class="choice">Battery</option>
-            </select>
+        <textarea id="choicer" placeholder="Enter phone name"></textarea>
+
+        <p>Battery: <span id="battery">N/A</span></p>
+        <p>Camera: <span id="camera">N/A</span></p>
+        <p>Chipset: <span id="chipset">N/A</span></p>
+        <p>Storage: <span id="storage">N/A</span></p>
+        <p>Price: <span id="price">N/A</span></p>
+        <p>Display: <span id="display">N/A</span></p>
+        <p>RAM: <span id="ram">N/A</span></p>
     </div>
-    
 </body>

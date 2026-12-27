@@ -9,7 +9,60 @@
     outline-color:brown;
 }
 
+.h2 , h1{
+    color: white;
+}
+
 .lil {
     font-size: 12px;
     font-weight: bold;
+}
+
+*,
+*::before,
+*::after {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    min-height: 100dvh;
+    position: relative;
+    /* Avoid overflow-x: hidden on body if you use position: sticky children */
+}
+
+    /* Fixed full-viewport gradient layer behind all content */
+    body::before {
+        content: "";
+        position: fixed;
+        inset: -25%; /* Oversized so edges never show during movement */
+        z-index: -1;
+        pointer-events: none;
+        background: linear-gradient( -45deg, #ffff, #0284c7 );
+        background-size: 200% 200%;
+        transform: translate3d(0, 0, 0);
+        will-change: transform;
+        animation: page-gradient-drift 18s ease-in-out infinite alternate;
+    }
+
+@keyframes page-gradient-drift {
+    0% {
+        transform: translate3d(-4%, -3%, 0) scale(1.05);
+    }
+
+    50% {
+        transform: translate3d(4%, 2%, 0) scale(1.08);
+    }
+
+    100% {
+        transform: translate3d(-2%, 4%, 0) scale(1.05);
+    }
+}
+
+@media (prefers-reduced-motion: reduce) {
+    body::before {
+        animation: none;
+        transform: none;
+        inset: 0;
+    }
 }
